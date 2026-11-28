@@ -46,6 +46,7 @@ image:
 ## Project Overview
 <div>
   <p>
-  This is a placecholder
+  Fluids Dissection:
+  We are taking apart a grass trimmer.
   </p>
 </div>
