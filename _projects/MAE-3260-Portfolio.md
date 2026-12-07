@@ -65,13 +65,13 @@ We will study how an autonomous aircraft will hold its pitch attitude when affec
   </p> -->
 
   <p>
-    <a href="{{ '/assets/temp_3260.pdf' | relative_url }}" target="_blank" rel="noopener">
+    <a href="{{ '/assets/PlaneX_3260.pdf' | relative_url }}" target="_blank" rel="noopener">
       Click For PDF!
     </a>
   </p>
 
   <iframe
-    src="{{ '/assets/temp_3260.pdf' | relative_url }}"
+    src="{{ '/assets/PlaneX_3260.pdf' | relative_url }}"
     class="pdf-frame"
     loading="lazy">
   </iframe>
