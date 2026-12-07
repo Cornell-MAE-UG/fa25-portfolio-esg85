@@ -89,7 +89,7 @@ image:
 </div>
 
 <div id="fluid-explanation-video" class="section-card">
-  <h2>Dissection Video</h2>
+  <h2>Explanation Video</h2>
 
   <iframe
     class="video-frame"
