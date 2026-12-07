@@ -45,7 +45,7 @@ image: /assets/images/wrench.jpg
 
 ## Project Overview
 
-For my final project in Mechanics of Materials (MAE 3270), I designed and optimized a torque wrench rated for 600 in-lbf. The primary objective was to maximize handle deflection to at least 1 inch for improved sensitivity, while strictly adhering to safety factors for static strength, fatigue life ($10^5$ cycles), and fracture toughness. I developed an analytical model to iteratively evaluate various geometries and materials, ultimately selecting annealed Ti-6Al-6V-2Sn for its superior strength-to-weight ratio, recyclability, and manufacturability. After finalizing the dimensions, I modeled the wrench in CAD and validated its structural integrity using ANSYS Finite Element Analysis, successfully achieving a 1.1-inch load point deflection while keeping the total weight to just 0.42 lbs.
+For my final project in Mechanics of Materials (MAE 3270), I designed and optimized a torque wrench rated for 600 in-lbf. The primary objective was to maximize handle deflection to at least 1 inch for improved sensitivity, while strictly adhering to safety factors for static strength, fatigue life (10^5 cycles), and fracture toughness. I developed an analytical model to iteratively evaluate various geometries and materials, ultimately selecting annealed Ti-6Al-6V-2Sn for its superior strength-to-weight ratio, recyclability, and manufacturability. After finalizing the dimensions, I modeled the wrench in CAD and validated its structural integrity using ANSYS Finite Element Analysis, successfully achieving a 1.1-inch load point deflection while keeping the total weight to just 0.42 lbs.
 
 
 <!-- <div class="toc-box">
