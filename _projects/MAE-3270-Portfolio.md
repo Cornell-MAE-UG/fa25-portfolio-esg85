@@ -1,8 +1,8 @@
 ---
 layout: project
-title: PlaneX
-description: Autonomous aircraft holding pitch attitude under simple vertical gusts.
-image: /assets/images/plane-photo.jpg
+title: MAE 3260 Portfolio
+description: Use CAD, hand calculations, and Ansys to optimize wrench design.
+image: /assets/images/wrench.jpg
 ---
 
 <style>
@@ -43,9 +43,9 @@ image: /assets/images/plane-photo.jpg
 }
 </style>
 
-## Abstract
+## Project Overview
 
-We will study how an autonomous aircraft will hold its pitch attitude when affected by a vertical gust. We picked this as it parallels the autonomous cars studied in MAE 3260, while applying the similar tools to a system with lightly damped, oscillatory dynamics. We will linearize the longitudinal equations of motion about steady, level flight and use the short period approximation. This gives a low order model in angle of attack, pitch rate, and pitch angle. This is driven by elevator deflection using published stability derivatives for a light general aviation aircraft. A gust will be modeled as a change in angle of attack, applied either as a step or as a short sinusoid lasting a few cycles. The sinusoid’s frequency will be swept near the short period natural frequency to show resonance. We will study the ODE’s and TFs of the pitch dynamics, build block diagrams and a state space model, design feedback controllers, and simulate the whole system in MATLAB. We will then compare the open-loop and closed-loop responses to the same gust cases using settling time, peak pitch error and steady state error.
+For my final project in Mechanics of Materials (MAE 3270), I designed and optimized a torque wrench rated for 600 in-lbf. The primary objective was to maximize handle deflection to at least 1 inch for improved sensitivity, while strictly adhering to safety factors for static strength, fatigue life ($10^5$ cycles), and fracture toughness. I developed an analytical model to iteratively evaluate various geometries and materials, ultimately selecting annealed Ti-6Al-6V-2Sn for its superior strength-to-weight ratio, recyclability, and manufacturability. After finalizing the dimensions, I modeled the wrench in CAD and validated its structural integrity using ANSYS Finite Element Analysis, successfully achieving a 1.1-inch load point deflection while keeping the total weight to just 0.42 lbs.
 
 
 <!-- <div class="toc-box">
@@ -58,15 +58,15 @@ We will study how an autonomous aircraft will hold its pitch attitude when affec
 </div> -->
 
 <div id="client-pitch" class="section-card">
-  <h2>Client Pitch</h2>
+  <h2>Report</h2>
 
-  <p>
+  <!-- <p>
     This milestone presents the original design concept, intended user need, and early validation plan for the spotted lanternfly trap.
-  </p>
+  </p> -->
 
   <p>
-    <a href="{{ '/assets/Batties_ClientPitch.pdf' | relative_url }}" target="_blank" rel="noopener">
-      Open Client Pitch PDF
+    <a href="{{ '/assets/LAST_HW.pdf' | relative_url }}" target="_blank" rel="noopener">
+      Download PDF
     </a>
   </p>
 
