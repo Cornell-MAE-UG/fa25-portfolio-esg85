@@ -14,6 +14,14 @@ image:
   background: #fafafa;
 }
 
+.video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
 .toc-box ul {
   margin: 0.5rem 0 0 1.2rem;
 }
@@ -47,6 +55,62 @@ image:
 <div>
   <p>
   Fluids Dissection:
-  We are taking apart a grass trimmer.
+  We are taking apart a weed whacker. Watch the videos below to see the process and fluid mechanical components!
   </p>
 </div>
+
+
+<!-- <div class="toc-box">
+  <strong>Contents</strong>
+  <ul>
+    <li><a class="jump-link" href="#client-pitch">Client Pitch</a></li>
+    <li><a class="jump-link" href="#functional-prototype">Functional Prototype</a></li>
+    <li><a class="jump-link" href="#client-report">Client Report</a></li>
+  </ul>
+</div> -->
+
+<div id="client-pitch" class="section-card">
+  <h2>Report</h2>
+
+  <!-- <p>
+    This milestone presents the original design concept, intended user need, and early validation plan for the spotted lanternfly trap.
+  </p> -->
+<div id="dissection-video" class="section-card">
+  <h2>Dissection Video</h2>
+
+  <iframe
+    class="video-frame"
+    src="https://m.youtube.com/embed/0DgDw1A1JnY"
+    title="Fluids Dissection Video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+
+<div id="fluid-explanation-video" class="section-card">
+  <h2>Dissection Video</h2>
+
+  <iframe
+    class="video-frame"
+    src="https://www.youtube.com/embed/4IgqqM_ml7s"
+    title="Fluid Device Explanation"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    loading="lazy">
+  </iframe>
+</div>
+
+  <p>
+    <a href="{{ '/assets/LAST_HW.pdf' | relative_url }}" target="_blank" rel="noopener">
+      Download PDF
+    </a>
+  </p>
+
+  <iframe
+    src="{{ '/assets/LAST_HW.pdf' | relative_url }}"
+    class="pdf-frame"
+    loading="lazy">
+  </iframe>
+</div>
+
