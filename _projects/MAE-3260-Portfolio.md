@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Wrench Materials Project
+title: MAE 3260 Portfolio
 description: Use CAD, hand calculations, and Ansys to optimize wrench design.
-image: /assets/images/plane-photo.jpg
+image: /assets/images/wrench.jpg
 ---
 
 <style>
