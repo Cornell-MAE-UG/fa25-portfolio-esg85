@@ -66,7 +66,7 @@ For my final project in Mechanics of Materials (MAE 3270), I designed and optimi
 
   <p>
     <a href="{{ '/assets/LAST_HW.pdf' | relative_url }}" target="_blank" rel="noopener">
-      report PDF
+      Download PDF
     </a>
   </p>
 
