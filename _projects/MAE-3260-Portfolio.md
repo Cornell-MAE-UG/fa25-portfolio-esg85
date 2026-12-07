@@ -58,20 +58,20 @@ We will study how an autonomous aircraft will hold its pitch attitude when affec
 </div> -->
 
 <div id="client-pitch" class="section-card">
-  <h2>Client Pitch</h2>
+  <h2>Report</h2>
 
-  <p>
+  <!-- <p>
     This milestone presents the original design concept, intended user need, and early validation plan for the spotted lanternfly trap.
-  </p>
+  </p> -->
 
   <p>
-    <a href="{{ '/assets/Batties_ClientPitch.pdf' | relative_url }}" target="_blank" rel="noopener">
-      Open Client Pitch PDF
+    <a href="{{ '/assets/temp_3260.pdf' | relative_url }}" target="_blank" rel="noopener">
+      Click For PDF!
     </a>
   </p>
 
   <iframe
-    src="{{ '/assets/Batties_ClientPitch.pdf' | relative_url }}"
+    src="{{ '/assets/temp_3260.pdf' | relative_url }}"
     class="pdf-frame"
     loading="lazy">
   </iframe>
