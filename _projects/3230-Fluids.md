@@ -70,7 +70,7 @@ image:
 </div> -->
 
 <div id="client-pitch" class="section-card">
-  <h2>Report</h2>
+  <h2>Videos</h2>
 
   <!-- <p>
     This milestone presents the original design concept, intended user need, and early validation plan for the spotted lanternfly trap.
@@ -101,7 +101,7 @@ image:
   </iframe>
 </div>
 
-  <p>
+  <!-- <p>
     <a href="{{ '/assets/LAST_HW.pdf' | relative_url }}" target="_blank" rel="noopener">
       Download PDF
     </a>
@@ -111,6 +111,6 @@ image:
     src="{{ '/assets/LAST_HW.pdf' | relative_url }}"
     class="pdf-frame"
     loading="lazy">
-  </iframe>
+  </iframe> -->
 </div>
 
