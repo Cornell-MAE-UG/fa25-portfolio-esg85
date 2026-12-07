@@ -71,7 +71,7 @@ For my final project in Mechanics of Materials (MAE 3270), I designed and optimi
   </p>
 
   <iframe
-    src="{{ '/assets/LAST_HW.pdf.pdf' | relative_url }}"
+    src="{{ '/assets/LAST_HW.pdf' | relative_url }}"
     class="pdf-frame"
     loading="lazy">
   </iframe>
